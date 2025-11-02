@@ -40,7 +40,7 @@ class Scd30 {
 
     result.co2_ppm = to_float(0);
     result.temp_deg_c = to_float(1);
-    test.rel_humidity_percent = to_float(2);
+    result.rel_humidity_percent = to_float(2);
 
     return result;
   }
