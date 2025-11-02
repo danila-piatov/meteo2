@@ -1,0 +1,6 @@
+/.metadata
+/.settings
+/Debug
+/Release
+*.bak
+.DS_Store
